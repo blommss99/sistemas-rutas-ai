@@ -43,7 +43,7 @@ def a_estrella(grafo, inicio, objetivo):
     return camino[::-1]
 
 
-# 🚀 EJECUCIÓN DEL PROGRAMA
+#  EJECUCIÓN DEL PROGRAMA
 inicio = "Portal Norte"
 destino = "Terminal"
 
